@@ -1,0 +1,71 @@
+# Nmap — the Network Mapper (https://nmap.org)
+id: nmap
+name: Nmap
+description: >
+  Network discovery, port scanning, service/version detection and security
+  auditing. Nmap is an upstream project; CIPHERX only describes it.
+category: network
+license:
+  spdx: GPL-2.0-only
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://nmap.org
+  documentation: https://nmap.org/book/
+  release: https://nmap.org/download.html
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - armv7
+    - x86_64
+    - x86
+requirements:
+  root: conditional
+  root_condition: >
+    Raw-packet scan types (SYN scan, OS detection, ARP scan) require root or
+    CAP_NET_RAW; the default TCP connect scan works unprivileged.
+  network: true
+dependencies:
+  runtime: []
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: nmap
+execution:
+  binaries:
+    - nmap
+    - ndiff
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: nmap
+  version_flag: --version
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: true
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes:
+    - GUI front-end (Zenmap) is not part of the Termux package.
+aliases: []
+tags:
+  - scanner
+  - recon
+  - network
+  - discovery
+provenance:
+  upstream_project: Nmap
+  upstream_repository: https://github.com/nmap/nmap
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

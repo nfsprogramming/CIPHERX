@@ -1,0 +1,9 @@
+# CIPHERX Tool Registry — canonical manifest
+#
+# The manifest separates the metadata FORMAT version (schema_version) from the
+# CATALOG release version (registry_version). See docs/REGISTRY-SPEC.md.
+#
+# This file is embedded into the CIPHERX binary at compile time; the loader
+# rejects unsupported schema versions instead of guessing (Phase 3 §32-§34).
+schema_version: "1"
+registry_version: "0.3.0"

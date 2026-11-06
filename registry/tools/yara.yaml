@@ -1,0 +1,65 @@
+# yara — pattern matching for malware research (https://virustotal.github.io/yara/)
+id: yara
+name: YARA
+description: >
+  Pattern matching swiss knife for malware researchers: identify and classify
+  malware samples by creating rules describing families of patterns. Upstream
+  project; CIPHERX only describes it.
+category: defensive
+license:
+  spdx: BSD-3-Clause
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://virustotal.github.io/yara/
+  documentation: https://yara.readthedocs.io/
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: false
+dependencies:
+  runtime: []
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: yara
+execution:
+  binaries:
+    - yara
+    - yarac
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: yara
+  version_flag: --version
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: defensive
+compatibility:
+  notes: []
+aliases: []
+tags:
+  - malware
+  - rules
+  - detection
+  - defensive
+provenance:
+  upstream_project: YARA
+  upstream_repository: https://github.com/VirusTotal/yara
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

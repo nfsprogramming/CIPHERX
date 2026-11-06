@@ -1,0 +1,62 @@
+# ffuf — fast web fuzzer (https://github.com/ffuf/ffuf)
+id: ffuf
+name: ffuf
+description: >
+  Fast web fuzzer written in Go for directory and parameter fuzzing against
+  web applications. Upstream project; CIPHERX only describes it.
+category: web
+license:
+  spdx: MIT
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://github.com/ffuf/ffuf
+  documentation: https://github.com/ffuf/ffuf#usage
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: true
+dependencies:
+  runtime: []
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: ffuf
+execution:
+  binaries:
+    - ffuf
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: ffuf
+  version_flag: -V
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: true
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes: []
+aliases: []
+tags:
+  - fuzzer
+  - web
+  - bruteforce
+provenance:
+  upstream_project: ffuf
+  upstream_repository: https://github.com/ffuf/ffuf
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

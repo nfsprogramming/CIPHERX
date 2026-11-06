@@ -1,0 +1,65 @@
+# binwalk — firmware and file analysis (https://github.com/ReFirmSolutions/binwalk)
+id: binwalk
+name: Binwalk
+description: >
+  Tool for searching binary images and firmware for embedded files, file
+  systems and compressed archives. Upstream project; CIPHERX only describes
+  it.
+category: forensics
+license:
+  spdx: MIT
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://github.com/ReFirmSolutions/binwalk
+  documentation: https://github.com/ReFirmSolutions/binwalk#readme
+platform:
+  android: true
+  termux: native
+  linux: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: false
+dependencies:
+  runtime:
+    - python
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: binwalk
+execution:
+  binaries:
+    - binwalk
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: binwalk
+  version_flag: --help
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes:
+    - Some extraction backends rely on external utilities that may not all be
+      present in Termux.
+aliases: []
+tags:
+  - firmware
+  - forensics
+  - signatures
+provenance:
+  upstream_project: Binwalk
+  upstream_repository: https://github.com/ReFirmSolutions/binwalk
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

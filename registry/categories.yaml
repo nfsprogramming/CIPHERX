@@ -1,0 +1,47 @@
+# CIPHERX frozen category model (Phase 3 §12).
+#
+# This file must mirror the frozen set in crates/registry/src/category.rs
+# exactly — same 14 IDs, no additions, no removals. The loader enforces this.
+categories:
+  - id: recon
+    name: Recon & OSINT
+    description: Information gathering and open-source intelligence
+  - id: network
+    name: Network Security
+    description: Network scanning, enumeration and traffic analysis
+  - id: web
+    name: Web Security
+    description: Web application and API security testing
+  - id: android
+    name: Android Security
+    description: Android application and device security analysis
+  - id: reverse
+    name: Reverse Engineering
+    description: Binary analysis and reverse engineering
+  - id: forensics
+    name: Digital Forensics
+    description: File, memory and artifact forensics
+  - id: password
+    name: Password & Authentication Security
+    description: Password auditing and authentication testing
+  - id: wireless
+    name: Wireless / Bluetooth / SDR
+    description: Wireless, Bluetooth and software-defined radio analysis
+  - id: defensive
+    name: Defensive Security
+    description: Detection, hardening and vulnerability management
+  - id: labs
+    name: Cybersecurity Labs
+    description: Intentionally vulnerable environments for training
+  - id: awareness
+    name: Security Awareness / Social Engineering Simulation
+    description: Controlled awareness and phishing simulation
+  - id: ai-security
+    name: AI Security
+    description: Security of AI/ML systems and models
+  - id: auditing
+    name: System / Security Auditing
+    description: Host and configuration auditing
+  - id: core
+    name: CIPHERX Core
+    description: Core platform capabilities

@@ -1,0 +1,24 @@
+[package]
+name = "cipherx-tui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+cipherx-core = { path = "../core" }
+cipherx-registry = { path = "../registry" }
+cipherx-storage = { path = "../storage" }
+cipherx-compatibility = { path = "../compatibility" }
+cipherx-installer = { path = "../installer" }
+cipherx-launcher = { path = "../launcher" }
+
+ratatui.workspace = true
+crossterm.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, features = ["full"] }
+tracing.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,64 @@
+# nuclei — vulnerability scanner (https://github.com/projectdiscovery/nuclei)
+id: nuclei
+name: Nuclei
+description: >
+  Fast, template-based vulnerability scanner for web applications, networks
+  and services, maintained by ProjectDiscovery.
+category: web
+license:
+  spdx: MIT
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://nuclei.projectdiscovery.io
+  documentation: https://docs.projectdiscovery.io/tools/nuclei/
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: true
+dependencies:
+  runtime: []
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: nuclei
+execution:
+  binaries:
+    - nuclei
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: nuclei
+  version_flag: --version
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: true
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes:
+    - Template updates download from the upstream template repository.
+aliases: []
+tags:
+  - scanner
+  - web
+  - cve
+  - templates
+provenance:
+  upstream_project: Nuclei
+  upstream_repository: https://github.com/projectdiscovery/nuclei
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

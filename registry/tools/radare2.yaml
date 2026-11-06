@@ -1,0 +1,69 @@
+# radare2 — reverse engineering framework (https://rada.re)
+id: radare2
+name: radare2
+description: >
+  Unix-like reverse engineering framework and command-line toolset for
+  disassembly, binary analysis and forensics. Upstream project; CIPHERX only
+  describes it.
+category: reverse
+license:
+  spdx: LGPL-3.0-only
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://rada.re
+  documentation: https://github.com/radareorg/radare2#readme
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - armv7
+    - x86_64
+    - x86
+requirements:
+  root: false
+  network: false
+dependencies:
+  runtime: []
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: radare2
+execution:
+  binaries:
+    - r2
+    - radare2
+    - rabin2
+    - rasm2
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: radare2
+  version_flag: -v
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes: []
+aliases:
+  - r2
+tags:
+  - disassembler
+  - reverse
+  - binary-analysis
+provenance:
+  upstream_project: radare2
+  upstream_repository: https://github.com/radareorg/radare2
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

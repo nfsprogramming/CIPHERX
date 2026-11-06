@@ -1,0 +1,66 @@
+# trivy — vulnerability and misconfiguration scanner (https://trivy.dev)
+id: trivy
+name: Trivy
+description: >
+  Comprehensive vulnerability and misconfiguration scanner for containers,
+  filesystems and code repositories, maintained by Aqua Security. Upstream
+  project; CIPHERX only describes it.
+category: defensive
+license:
+  spdx: Apache-2.0
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://trivy.dev
+  documentation: https://trivy.dev/latest/docs/
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: false
+dependencies:
+  runtime: []
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: trivy
+execution:
+  binaries:
+    - trivy
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: trivy
+  version_flag: --version
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: defensive
+compatibility:
+  notes:
+    - Vulnerability database downloads are large; scanning local targets
+      works offline once the DB is cached.
+aliases: []
+tags:
+  - scanner
+  - cve
+  - containers
+  - defensive
+provenance:
+  upstream_project: Trivy
+  upstream_repository: https://github.com/aquasecurity/trivy
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

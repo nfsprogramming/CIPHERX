@@ -1,0 +1,66 @@
+# jadx — Dex to Java decompiler (https://github.com/skylot/jadx)
+id: jadx
+name: JADX
+description: >
+  Dex to Java decompiler for Android application analysis. Produces readable
+  Java source from APK and DEX files. Upstream project; CIPHERX only
+  describes it.
+category: android
+license:
+  spdx: GPL-3.0-only
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://github.com/skylot/jadx
+  documentation: https://github.com/skylot/jadx#readme
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: false
+dependencies:
+  runtime:
+    - java
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: jadx
+execution:
+  binaries:
+    - jadx
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: jadx
+  version_flag: --version
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes:
+    - The Swing GUI (jadx-gui) is not usable headless in Termux; the CLI works.
+aliases: []
+tags:
+  - decompiler
+  - apk
+  - android
+  - static-analysis
+provenance:
+  upstream_project: jadx
+  upstream_repository: https://github.com/skylot/jadx
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

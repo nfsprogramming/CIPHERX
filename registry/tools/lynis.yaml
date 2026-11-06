@@ -1,0 +1,67 @@
+# lynis — security auditing (https://cisofy.com/lynis/)
+id: lynis
+name: Lynis
+description: >
+  Security auditing and hardening tool for Unix-based systems: performs
+  in-depth host audits and suggests hardening measures. Upstream project;
+  CIPHERX only describes it.
+category: auditing
+license:
+  spdx: GPL-3.0-only
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://cisofy.com/lynis/
+  documentation: https://cisofy.com/documentation/lynis/
+platform:
+  android: true
+  termux: native
+  linux: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: conditional
+  root_condition: >
+    Lynis runs unprivileged by default; a subset of audit tests inspects
+    areas only visible with root and is skipped without it.
+  network: false
+dependencies:
+  runtime: []
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: lynis
+execution:
+  binaries:
+    - lynis
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: lynis
+  version_flag: --version
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes:
+    - Some Linux-specific tests do not apply to the Android/Termux
+      environment and are reported as skipped by the tool itself.
+aliases: []
+tags:
+  - audit
+  - hardening
+  - compliance
+provenance:
+  upstream_project: Lynis
+  upstream_repository: https://github.com/CISOfy/lynis
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

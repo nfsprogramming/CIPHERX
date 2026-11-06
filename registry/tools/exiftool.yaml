@@ -1,0 +1,65 @@
+# exiftool — metadata reader/writer (https://exiftool.org)
+id: exiftool
+name: ExifTool
+description: >
+  Read, write and edit file metadata (EXIF, GPS, XMP) in images, videos and
+  documents. Widely used in OSINT and forensics. Upstream project; CIPHERX
+  only describes it.
+category: forensics
+license:
+  spdx: GPL-1.0-or-later OR Artistic-1.0-Perl
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://exiftool.org
+  documentation: https://exiftool.org/#documentation
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: false
+dependencies:
+  runtime:
+    - perl
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: exiftool
+execution:
+  binaries:
+    - exiftool
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: exiftool
+  version_flag: -ver
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes: []
+aliases: []
+tags:
+  - metadata
+  - osint
+  - forensics
+  - exif
+provenance:
+  upstream_project: ExifTool
+  upstream_repository: https://exiftool.org
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

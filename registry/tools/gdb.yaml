@@ -1,0 +1,65 @@
+# gdb — GNU Debugger (https://www.gnu.org/software/gdb/)
+id: gdb
+name: GDB
+description: >
+  The GNU Project debugger: source-level debugging, breakpoint management and
+  memory inspection for native programs. Upstream project; CIPHERX only
+  describes it.
+category: reverse
+license:
+  spdx: GPL-3.0-or-later
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://www.gnu.org/software/gdb/
+  documentation: https://sourceware.org/gdb/documentation/
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: false
+dependencies:
+  runtime: []
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: gdb
+execution:
+  binaries:
+    - gdb
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: gdb
+  version_flag: --version
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes:
+    - Debugging other apps' processes on Android is restricted by the OS; use
+      gdb on programs you launch yourself.
+aliases: []
+tags:
+  - debugger
+  - reverse
+  - dynamic-analysis
+provenance:
+  upstream_project: GNU Debugger
+  upstream_repository: https://sourceware.org/git/gdb.git
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"

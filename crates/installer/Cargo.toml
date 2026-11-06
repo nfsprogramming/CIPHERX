@@ -1,0 +1,21 @@
+[package]
+name = "cipherx-installer"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description.workspace = true
+
+[dependencies]
+cipherx-core = { path = "../core" }
+cipherx-registry = { path = "../registry" }
+cipherx-compatibility = { path = "../compatibility" }
+cipherx-storage = { path = "../storage" }
+serde.workspace = true
+sha2.workspace = true
+tar.workspace = true
+flate2.workspace = true
+reqwest.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

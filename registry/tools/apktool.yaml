@@ -1,0 +1,66 @@
+# apktool — Android APK resource and manifest decoder (https://apktool.org)
+id: apktool
+name: APKTool
+description: >
+  Tool for reverse engineering Android APK files: decodes resources to nearly
+  original form and disassembles DEX to smali. Upstream project; CIPHERX only
+  describes it.
+category: android
+license:
+  spdx: Apache-2.0
+source:
+  type: termux-package
+  repository: termux-packages
+  homepage: https://apktool.org
+  documentation: https://apktool.org/documentation
+platform:
+  android: true
+  termux: native
+  linux: true
+  windows: true
+  architecture:
+    - aarch64
+    - x86_64
+requirements:
+  root: false
+  network: false
+dependencies:
+  runtime:
+    - java
+  build: []
+  packages: []
+  tools: []
+installation:
+  method: termux-package
+  package: apktool
+execution:
+  binaries:
+    - apktool
+  args: []
+update:
+  method: termux-package
+verification:
+  binary: apktool
+  version_flag: --version
+integrity:
+  algorithm: sha256
+  checksum: null
+security:
+  requires_target: false
+  safe_default: true
+usage:
+  mode: general
+compatibility:
+  notes: []
+aliases:
+  - apk-tool
+tags:
+  - apk
+  - android
+  - smali
+  - static-analysis
+provenance:
+  upstream_project: APKTool
+  upstream_repository: https://github.com/iBotPeaches/Apktool
+  maintained_by: upstream
+  record_reviewed: "2026-10-04"
